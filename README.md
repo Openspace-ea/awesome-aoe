@@ -25,6 +25,7 @@ AOE 由[太空地图（SpaceMapper）](https://spacemapper.cn)提供，接口按
 
 - [AOE Beginner 教学站](https://openspace-ea.com/aoe-beginner/) - 面向零基础用户的动手教程：申请 API Key、配置拉取、表格读字段、Three.js 3D 看卫星与闭环轨道。（本组织）
 - [AOE Beginner 源码](https://github.com/Openspace-ea/AOE-Beginner) - 教学应用与 AOE SDK 的 monorepo；包含内置示例快照（约 2.5 万条）和完整的字段词典。（本组织）
+- [AOE 文档站](https://openspace-ea.com/aoe-docs/) - AOE 字段与格式参考手册：19 个字段词典、JSON / TLE / OMM 字段映射、ECI / ECEF 转换速查、OpenAPI 3.1 规范与 Postman 集合。（本组织）
 - [AOE 字段词典](https://github.com/Openspace-ea/AOE-Beginner/blob/main/aoe-sdk/docs/FIELDS.md) - 19 个 AOE 字段的中文含义、单位、原始字段名与解读要点。（本组织）
 - [AOE SDK（TypeScript）](https://github.com/Openspace-ea/AOE-Beginner/tree/main/aoe-sdk/typescript) - npm 包 `@openspace-ea/aoe-sdk`，零运行时依赖，支持拉取、归一化、轨道换算与 OMM 输出。（本组织）
 - [AOE SDK（Python）](https://github.com/Openspace-ea/AOE-Beginner/tree/main/aoe-sdk/python) - PyPI 包 `aoe-sdk`，仅依赖标准库，接口与 TypeScript 版保持一致。（本组织）

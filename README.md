@@ -33,6 +33,7 @@ AOE 由[太空地图（SpaceMapper）](https://spacemapper.cn)提供，接口按
 ## 数据与镜像
 
 - [AOE 每日快照](https://github.com/Openspace-ea/AOE-Beginner/releases) - 通过 GitHub Actions 每天自动归档的全量 AOE 快照（`aoe-snapshot-YYYY-MM-DD.json.gz`），标签为 `snapshot-YYYY-MM-DD`，适合离线学习与复现分析。（本组织）
+- [AOE 内置示例快照](https://github.com/Openspace-ea/AOE-Beginner/blob/main/public/data/aoeSnapshot.json) - 教学站内置的历史 AOE 快照（约 2.5 万条），可直接下载用于离线练习与字段学习。（本组织）
 - [CelesTrak](https://celestrak.org/) - 公开的 TLE 轨道根数数据源与轨道基础科普专栏，可用于与 AOE 数据交叉对照。（第三方）
 - [Space-Track](https://www.space-track.org/) - 北美防空司令部（NORAD）编目数据官方分发站点，提供 TLE、SATCAT 等数据（需注册账号）。（第三方）
 - [ESA DISCOSweb](https://discosweb.esoc.esa.int/) - 欧洲空间局空间物体数据库，提供卫星、碎片、火箭残骸的物理与轨道信息。（第三方）
@@ -42,6 +43,8 @@ AOE 由[太空地图（SpaceMapper）](https://spacemapper.cn)提供，接口按
 - [CelesTrak Columns](https://celestrak.org/columns/) - 关于两行根数（TLE）、SGP4 传播与轨道坐标系的系列科普文章。（第三方）
 - [NASA Orbital Debris Program Office](https://orbitaldebris.jsc.nasa.gov/) - NASA 轨道碎片项目办公室：空间碎片基础知识、统计与研究资料。（第三方）
 - [ESA Space Debris](https://www.esa.int/Space_Safety/Space_Debris) - 欧洲空间局空间碎片专题：碎片环境、监测与减缓措施科普。（第三方）
+- [IADC（机构间空间碎片协调委员会）](https://www.iadc-home.org/) - 空间碎片协调、减缓指南与研究成果的国际合作组织官网。（第三方）
+- [Space-Track Documentation](https://www.space-track.org/documentation) - 官方接口与数据字段文档、TLE/SATCAT 使用说明与常见问题。（第三方）
 
 ## 开发库与 SDK
 
@@ -59,6 +62,7 @@ AOE 由[太空地图（SpaceMapper）](https://spacemapper.cn)提供，接口按
 - [Heavens-Above](https://heavens-above.com/) - 卫星过境预报与观测工具，可按观测地点查询可见卫星与亮度。（第三方）
 - [N2YO](https://www.n2yo.com/) - 卫星实时跟踪、过境预报与地面轨迹查询网站。（第三方）
 - [Stuff in Space](https://stuffin.space/) - 近地轨道物体（卫星、碎片、火箭残骸）的交互式 3D 可视化。（第三方）
+- [Gpredict](https://gpredict.oz9aec.net/) - 开源卫星跟踪与过境预报软件，支持实时位置、地面轨迹和观测计划。（第三方）
 
 ## 社区与贡献
 

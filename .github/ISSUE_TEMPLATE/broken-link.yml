@@ -1,0 +1,26 @@
+name: 反馈失效链接
+description: 报告 README 中无法访问、错误跳转或已下线的资源
+title: "[失效链接] "
+labels: ["broken-link"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: 条目名称或链接
+      placeholder: 例如 Skyfield 或 https://example.com
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题说明
+      description: 例如 404、域名过期、跳转到无关页面等
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: 可选的替代链接
+      placeholder: 如果知道新的官方地址，请补充
+    validations:
+      required: false

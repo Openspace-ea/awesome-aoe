@@ -1,0 +1,67 @@
+name: 提交新资源
+description: 推荐一个新的 AOE / 卫星轨道数据相关资源
+title: "[资源] "
+labels: ["resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢推荐！提交前请确认资源符合 [收录标准](https://github.com/Openspace-ea/awesome-aoe/blob/main/CONTRIBUTING.md#收录标准)，且没有在 README 中重复出现。
+  - type: input
+    id: name
+    attributes:
+      label: 资源名称
+      placeholder: 例如 Skyfield
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 链接
+      description: 请使用可直接访问的 HTTPS 链接
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议分类
+      options:
+        - 官方资源
+        - 本组织项目
+        - 数据与镜像
+        - 学习与教程
+        - 开发库与 SDK
+        - 可视化与工具
+        - 其他 / 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: attribution
+    attributes:
+      label: 资源属性
+      options:
+        - 官方
+        - 本组织
+        - 第三方
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 一句话说明
+      description: 80 字以内，说明它是什么、能做什么
+      placeholder: Python 高精度天文计算库，可用于卫星位置、过境与可见性计算。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认事项
+      options:
+        - label: 链接可公开访问，且与卫星轨道数据或空间目标相关
+          required: true
+        - label: 我已确认该资源未在 README 中重复收录
+          required: true
+        - label: 我了解收录不代表对第三方项目的官方背书
+          required: true

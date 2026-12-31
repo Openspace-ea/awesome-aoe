@@ -1,0 +1,5 @@
+# 以下站点在自动化环境中不稳定（拦截爬虫、返回空 Location 的 301 或偶发 5xx），
+# 浏览器中访问正常，交由人工/Issue 巡检确认：
+https://stuffin.space
+https://heavens-above.com
+https://www.heavens-above.com
